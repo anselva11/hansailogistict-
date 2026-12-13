@@ -1,0 +1,137 @@
+/* ==========================================================================
+   HANSAI LOGISTICS & TRUCKING — Corporate Design System Stylesheet
+   ========================================================================== */
+
+:root {
+  --hansai-navy: #0B2342;
+  --hansai-navy-dark: #07182E;
+  --hansai-blue: #155AA8;
+  --hansai-bright: #2489D8;
+  --hansai-white: #FFFFFF;
+  --hansai-gray: #F4F6F9;
+  --hansai-border: #DCE3EC;
+  --hansai-ink: #132238;
+  --hansai-muted: #52637A;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--hansai-ink);
+  background-color: var(--hansai-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Custom hairline corporate accents */
+.corporate-rule {
+  height: 2px;
+  width: 56px;
+  background-color: var(--hansai-blue);
+}
+
+.corporate-rule-bright {
+  height: 2px;
+  width: 56px;
+  background-color: var(--hansai-bright);
+}
+
+/* Header & Navigation Dropdowns */
+.site-header {
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 8px 24px rgba(11, 35, 66, 0.08);
+}
+
+.nav-dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu,
+.nav-dropdown.is-open .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Industrial Image Frame Hover */
+.img-zoom-container {
+  overflow: hidden;
+}
+
+.img-zoom-container img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .img-zoom-container img,
+.img-zoom-container:hover img {
+  transform: scale(1.04);
+}
+
+/* Lightbox Modal */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: rgba(7, 24, 46, 0.92);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.lightbox-backdrop.is-open {
+  display: flex;
+}
+
+/* Subtle architectural grid background (used sparingly on navy sections) */
+.navy-structural-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Form Input Focus */
+.corporate-input {
+  width: 100%;
+  border: 1px solid #CBD5E1;
+  background-color: #FFFFFF;
+  color: #132238;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.9375rem;
+  border-radius: 2px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.corporate-input:focus {
+  outline: none;
+  border-color: #155AA8;
+  box-shadow: 0 0 0 3px rgba(21, 90, 168, 0.12);
+}
+
+.corporate-input.is-invalid {
+  border-color: #DC2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .img-zoom-container img,
+  .nav-dropdown-menu {
+    transition: none;
+  }
+}

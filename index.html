@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HANSAI Logistics &amp; Trucking | Integrated Logistics &amp; Transportation Solutions</title>
+  <meta name="description" content="HANSAI Logistics & Trucking is an Indonesian logistics, warehousing, general cargo, and heavy trucking corporation operating in Tangerang, MM2100 Industrial Town, and Tanjung Priok Port." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="./assets/js/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body class="bg-white text-[#132238] antialiased selection:bg-[#155AA8] selection:text-white">
+
+  <!-- Top Corporate Utility Bar -->
+  <div class="bg-[#0B2342] text-white text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <span class="font-medium tracking-wide text-slate-200">HANSAI LOGISTICS &amp; TRUCKING — Moving Your Business Forward.</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6 text-slate-300">
+        <span>HQ: Tangerang, Greater Jakarta</span>
+        <span class="text-white/25">|</span>
+        <span>MM2100 Cikarang &amp; Tanjung Priok Port</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-header" class="site-header sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#DCE3EC]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="./index.html" class="flex items-center shrink-0 focus:outline-none" aria-label="HANSAI Logistics & Trucking Home">
+          <img src="./assets/images/logo-wide.jpeg" alt="HANSAI Logistics & Trucking" class="h-10 sm:h-11 w-auto object-contain mix-blend-multiply" />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-[#0B2342]" aria-label="Primary Navigation">
+          <a href="./index.html" class="text-[#155AA8] border-b-2 border-[#155AA8] py-1 transition-colors">Home</a>
+          <a href="./about.html" class="hover:text-[#155AA8] py-1 transition-colors">About Us</a>
+
+          <!-- Services Dropdown -->
+          <div class="nav-dropdown relative">
+            <button type="button" data-dropdown-trigger class="inline-flex items-center gap-1.5 hover:text-[#155AA8] py-2 transition-colors focus:outline-none" aria-haspopup="true" aria-expanded="false">
+              <span>Services</span>
+              <svg class="w-3.5 h-3.5 text-[#52637A]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="nav-dropdown-menu absolute left-0 top-full pt-2 w-72 z-50">
+              <div class="bg-white border border-[#DCE3EC] shadow-corporate-lg p-2">
+                <a href="./services.html" class="block px-3.5 py-2.5 text-xs uppercase tracking-[0.12em] font-bold text-[#155AA8] border-b border-slate-100 hover:bg-[#F4F6F9]">All Logistics Services</a>
+                <a href="./services/cargo-transportation.html" class="block px-3.5 py-2.5 hover:bg-[#F4F6F9] transition-colors">
+                  <span class="block text-sm font-semibold text-[#0B2342]">Cargo Transportation</span>
+                  <span class="block text-xs font-normal text-[#52637A]">FTL, LTL &amp; intercity distribution</span>
+                </a>
+                <a href="./services/general-cargo.html" class="block px-3.5 py-2.5 hover:bg-[#F4F6F9] transition-colors">
+                  <span class="block text-sm font-semibold text-[#0B2342]">General Cargo</span>
+                  <span class="block text-xs font-normal text-[#52637A]">Industrial, steel &amp; commercial goods</span>
+                </a>
+                <a href="./services/heavy-trucking.html" class="block px-3.5 py-2.5 hover:bg-[#F4F6F9] transition-colors">
+                  <span class="block text-sm font-semibold text-[#0B2342]">Heavy Trucking</span>
+                  <span class="block text-xs font-normal text-[#52637A]">Lowbed, machinery &amp; project haulage</span>
+                </a>
+                <a href="./services/warehousing-storage.html" class="block px-3.5 py-2.5 hover:bg-[#F4F6F9] transition-colors">
+                  <span class="block text-sm font-semibold text-[#0B2342]">Warehousing &amp; Storage</span>
+                  <span class="block text-xs font-normal text-[#52637A]">MM2100 Cikarang &amp; Tanjung Priok</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="./fleet.html" class="hover:text-[#155AA8] py-1 transition-colors">Fleet &amp; Equipment</a>
+          <a href="./warehousing.html" class="hover:text-[#155AA8] py-1 transition-colors">Warehousing</a>
+          <a href="./network.html" class="hover:text-[#155AA8] py-1 transition-colors">Network</a>
+          <a href="./contact.html" class="hover:text-[#155AA8] py-1 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary Quote CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="./quote.html" data-btn-motion class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold tracking-wide rounded-sm transition-colors">
+            Request a Quote
+          </a>
+          <button id="mobile-menu-toggle" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 border border-[#DCE3EC] text-[#0B2342] hover:bg-[#F4F6F9] rounded-sm" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-[#DCE3EC] max-h-[calc(100vh-5rem)] overflow-y-auto">
+      <div class="px-4 py-5 space-y-1 text-sm font-semibold text-[#0B2342]">
+        <a href="./index.html" class="block px-3 py-2.5 bg-[#F4F6F9] text-[#155AA8]">Home</a>
+        <a href="./about.html" class="block px-3 py-2.5 hover:bg-[#F4F6F9]">About Us</a>
+        <div>
+          <button id="mobile-services-toggle" type="button" class="w-full flex items-center justify-between px-3 py-2.5 hover:bg-[#F4F6F9]" aria-expanded="false">
+            <span>Services</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div id="mobile-services-submenu" class="hidden pl-4 mt-1 space-y-1 border-l-2 border-[#155AA8] ml-3">
+            <a href="./services.html" class="block px-3 py-2 text-xs uppercase tracking-wider text-[#155AA8]">Services Overview</a>
+            <a href="./services/cargo-transportation.html" class="block px-3 py-2 font-medium text-[#52637A] hover:text-[#0B2342]">Cargo Transportation</a>
+            <a href="./services/general-cargo.html" class="block px-3 py-2 font-medium text-[#52637A] hover:text-[#0B2342]">General Cargo</a>
+            <a href="./services/heavy-trucking.html" class="block px-3 py-2 font-medium text-[#52637A] hover:text-[#0B2342]">Heavy Trucking</a>
+            <a href="./services/warehousing-storage.html" class="block px-3 py-2 font-medium text-[#52637A] hover:text-[#0B2342]">Warehousing &amp; Storage</a>
+          </div>
+        </div>
+        <a href="./fleet.html" class="block px-3 py-2.5 hover:bg-[#F4F6F9]">Fleet &amp; Equipment</a>
+        <a href="./warehousing.html" class="block px-3 py-2.5 hover:bg-[#F4F6F9]">Warehousing</a>
+        <a href="./network.html" class="block px-3 py-2.5 hover:bg-[#F4F6F9]">Network</a>
+        <a href="./contact.html" class="block px-3 py-2.5 hover:bg-[#F4F6F9]">Contact</a>
+        <div class="pt-3 border-t border-slate-100">
+          <a href="./quote.html" class="block w-full text-center px-5 py-3 bg-[#0B2342] text-white font-semibold rounded-sm">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 4. HOMEPAGE HERO SECTION -->
+    <section class="relative min-h-[600px] lg:min-h-[680px] flex items-center bg-[#0B2342] overflow-hidden">
+      <!-- Background Fleet & Container Port Image -->
+      <div class="absolute inset-0">
+        <img
+          data-hero-bg
+          src="./assets/images/hero-port-fleet.jpg"
+          alt="Fleet of HANSAI navy-blue and white logistics trucks and container prime movers operating inside a container seaport terminal"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0B2342]/95 via-[#0B2342]/80 to-[#0B2342]/35"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0B2342]/80 via-transparent to-transparent"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+        <div class="max-w-3xl">
+          <div data-hero-animate class="inline-flex items-center gap-3 mb-6">
+            <span class="h-[2px] w-10 bg-[#2489D8]"></span>
+            <span class="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-[#2489D8]">
+              HANSAI LOGISTICS &amp; TRUCKING — INDONESIA
+            </span>
+          </div>
+
+          <h1 data-hero-animate class="text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-white tracking-tight leading-[1.08] uppercase">
+            INTEGRATED LOGISTICS &amp; TRANSPORTATION SOLUTIONS
+          </h1>
+
+          <p data-hero-animate class="mt-6 text-base sm:text-lg lg:text-xl text-slate-200 leading-relaxed max-w-2xl font-normal">
+            Delivering reliable cargo transportation, professional warehousing, and heavy trucking services to support Indonesia's growing industries.
+          </p>
+
+          <div data-hero-animate class="mt-9 flex flex-wrap items-center gap-4">
+            <a href="#services" data-btn-motion class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-[#155AA8] hover:bg-[#2489D8] text-white text-sm font-semibold tracking-wide rounded-sm transition-colors">
+              <span>Explore Our Services</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="./quote.html" data-btn-motion class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-white hover:bg-[#F4F6F9] text-[#0B2342] text-sm font-semibold tracking-wide rounded-sm transition-colors">
+              <span>Request a Quote</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Footprint Strip (Verified Locations Only) -->
+    <section class="bg-[#07182E] border-t border-white/10 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10">
+          <div class="py-5 md:pr-8 flex items-start gap-4">
+            <div class="w-9 h-9 shrink-0 bg-[#155AA8]/30 border border-[#2489D8]/40 flex items-center justify-center text-[#2489D8] font-bold text-xs">HQ</div>
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.16em] text-slate-400 font-semibold">Headquarters</p>
+              <p class="text-sm font-semibold text-white mt-0.5">Tangerang, Greater Jakarta, Indonesia</p>
+            </div>
+          </div>
+          <div class="py-5 md:px-8 flex items-start gap-4">
+            <div class="w-9 h-9 shrink-0 bg-[#155AA8]/30 border border-[#2489D8]/40 flex items-center justify-center text-[#2489D8] font-bold text-xs">W1</div>
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.16em] text-slate-400 font-semibold">Industrial Warehouse</p>
+              <p class="text-sm font-semibold text-white mt-0.5">MM2100 Industrial Town, Cikarang, West Java</p>
+            </div>
+          </div>
+          <div class="py-5 md:pl-8 flex items-start gap-4">
+            <div class="w-9 h-9 shrink-0 bg-[#155AA8]/30 border border-[#2489D8]/40 flex items-center justify-center text-[#2489D8] font-bold text-xs">W2</div>
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.16em] text-slate-400 font-semibold">Port Warehouse</p>
+              <p class="text-sm font-semibold text-white mt-0.5">Tanjung Priok Port Area, North Jakarta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT US SECTION -->
+    <section id="about" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Left: Corporate Overview Copy -->
+          <div class="lg:col-span-6" data-reveal>
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">About HANSAI Logistics &amp; Trucking</p>
+            <div class="corporate-rule mt-3 mb-5"></div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2342] tracking-tight leading-tight">
+              Your Trusted Logistics &amp; Transportation Partner
+            </h2>
+
+            <div class="mt-6 space-y-4 text-base text-[#52637A] leading-relaxed">
+              <p>
+                HANSAI Logistics &amp; Trucking is an Indonesian logistics and transportation company focused on delivering dependable cargo transportation, warehousing, and heavy trucking solutions.
+              </p>
+              <p>
+                With strategically located operational facilities in Tangerang, MM2100 Industrial Town, and Tanjung Priok Port, HANSAI aims to support the supply chain requirements of businesses across various industrial sectors.
+              </p>
+              <p>
+                We are committed to operational reliability, efficient distribution, cargo safety, and professional service.
+              </p>
+            </div>
+
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <a href="./about.html" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors">
+                <span>Company Profile</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </a>
+              <a href="./network.html" class="inline-flex items-center gap-2 px-6 py-3 border border-[#DCE3EC] hover:border-[#155AA8] text-[#0B2342] text-sm font-semibold rounded-sm transition-colors">
+                <span>View Operational Network</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Tangerang Headquarters Photography -->
+          <div class="lg:col-span-6" data-reveal data-reveal-delay="0.1">
+            <div class="border border-[#DCE3EC] bg-[#F4F6F9] p-2.5 shadow-corporate">
+              <div class="img-zoom-container aspect-[16/10] bg-slate-200">
+                <img
+                  src="./assets/images/headquarters-tangerang.jpeg"
+                  alt="HANSAI Logistics & Trucking Corporate Headquarters in Tangerang, Greater Jakarta"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="px-3 py-3 flex items-center justify-between text-xs text-[#52637A]">
+                <span class="font-semibold text-[#0B2342]">HANSAI Corporate Headquarters</span>
+                <span>Tangerang, Greater Jakarta, Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Overview, Mission, Vision, Commitment Grid -->
+        <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal-group>
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-7">
+            <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#155AA8]">01 / Overview</span>
+            <h3 class="mt-2.5 text-lg font-bold text-[#0B2342]">Company Overview</h3>
+            <p class="mt-3 text-sm text-[#52637A] leading-relaxed">
+              An integrated logistics and transportation partner serving industrial, manufacturing, construction, trading, distribution, energy, and mining companies across Indonesia.
+            </p>
+          </div>
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-7">
+            <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#155AA8]">02 / Purpose</span>
+            <h3 class="mt-2.5 text-lg font-bold text-[#0B2342]">Our Mission</h3>
+            <p class="mt-3 text-sm text-[#52637A] leading-relaxed">
+              To provide dependable and efficient logistics solutions that connect businesses, industries, and markets.
+            </p>
+          </div>
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-7">
+            <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#155AA8]">03 / Direction</span>
+            <h3 class="mt-2.5 text-lg font-bold text-[#0B2342]">Our Vision</h3>
+            <p class="mt-3 text-sm text-[#52637A] leading-relaxed">
+              To become a trusted integrated logistics and transportation partner in Indonesia.
+            </p>
+          </div>
+          <div data-reveal-item class="border border-[#0B2342] bg-[#0B2342] text-white p-7">
+            <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#2489D8]">04 / Standard</span>
+            <h3 class="mt-2.5 text-lg font-bold text-white">Our Commitment</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Dedicated to operational reliability, efficient distribution, cargo safety, and responsive professional service on every shipment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OUR SERVICES SECTION -->
+    <section id="services" class="py-20 lg:py-28 bg-[#F4F6F9] border-y border-[#DCE3EC]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14" data-reveal>
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Core Capabilities</p>
+            <div class="corporate-rule mt-3 mb-5"></div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2342] tracking-tight">Our Services</h2>
+            <p class="mt-4 text-base text-[#52637A] leading-relaxed">
+              End-to-end freight transportation, strategically positioned warehousing, specialized heavy trucking, and general cargo handling tailored for industrial supply chains.
+            </p>
+          </div>
+          <a href="./services.html" class="inline-flex items-center gap-2 text-sm font-bold text-[#155AA8] hover:text-[#0B2342] transition-colors shrink-0">
+            <span>View Full Services Overview</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="space-y-12">
+          <!-- SERVICE 01 — CARGO TRANSPORTATION -->
+          <article class="group bg-white border border-[#DCE3EC] shadow-corporate grid grid-cols-1 lg:grid-cols-12 overflow-hidden" data-reveal>
+            <div class="lg:col-span-6 img-zoom-container bg-slate-100 min-h-[280px]">
+              <img
+                src="./assets/images/truck-heavy-corrugated-box.jpeg"
+                alt="HANSAI heavy-duty cargo box truck prepared for domestic and intercity freight transportation"
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="lg:col-span-6 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Service 01</span>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-[#52637A]">Freight Distribution</span>
+                </div>
+                <h3 class="mt-5 text-2xl sm:text-3xl font-extrabold text-[#0B2342] tracking-tight">Cargo Transportation</h3>
+                <p class="mt-3 text-sm sm:text-base text-[#52637A] leading-relaxed">
+                  Reliable cargo transportation solutions for commercial and industrial shipments across major business corridors.
+                </p>
+
+                <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-[#132238] font-medium">
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Domestic Cargo Delivery</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Intercity Transportation</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Distribution &amp; Delivery</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Full Truckload (FTL)</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Less Than Truckload (LTL)</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Industrial Cargo Transportation</li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-4">
+                <a href="./services/cargo-transportation.html" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors">
+                  <span>Service Details</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </a>
+                <a href="./quote.html?service=Cargo%20Transportation" class="text-sm font-semibold text-[#155AA8] hover:text-[#0B2342] transition-colors">Request Cargo Quote &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SERVICE 02 — WAREHOUSING & STORAGE -->
+          <article class="group bg-white border border-[#DCE3EC] shadow-corporate grid grid-cols-1 lg:grid-cols-12 overflow-hidden" data-reveal>
+            <div class="lg:col-span-6 lg:order-2 img-zoom-container bg-slate-100 min-h-[280px]">
+              <img
+                src="./assets/images/warehouse-mm2100.jpeg"
+                alt="HANSAI industrial warehouse facility with numbered loading docks and distribution box trucks"
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="lg:col-span-6 lg:order-1 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Service 02</span>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-[#52637A]">Storage &amp; Consolidation</span>
+                </div>
+                <h3 class="mt-5 text-2xl sm:text-3xl font-extrabold text-[#0B2342] tracking-tight">Warehousing &amp; Storage</h3>
+                <p class="mt-3 text-sm sm:text-base text-[#52637A] leading-relaxed">
+                  Professional storage and warehouse management solutions strategically located near major industrial and port areas.
+                </p>
+
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="bg-[#F4F6F9] border border-[#DCE3EC] p-4">
+                    <p class="text-xs font-bold uppercase tracking-wider text-[#155AA8]">Location A</p>
+                    <h4 class="text-sm font-bold text-[#0B2342] mt-1">MM2100 Industrial Town</h4>
+                    <p class="text-xs text-[#52637A]">Cikarang, West Java</p>
+                    <ul class="mt-2.5 space-y-1 text-xs text-[#132238]">
+                      <li>&bull; Industrial Warehousing</li>
+                      <li>&bull; General Cargo &amp; Inventory Storage</li>
+                      <li>&bull; Loading, Unloading &amp; Distribution</li>
+                    </ul>
+                  </div>
+                  <div class="bg-[#F4F6F9] border border-[#DCE3EC] p-4">
+                    <p class="text-xs font-bold uppercase tracking-wider text-[#155AA8]">Location B</p>
+                    <h4 class="text-sm font-bold text-[#0B2342] mt-1">Tanjung Priok Port Area</h4>
+                    <p class="text-xs text-[#52637A]">North Jakarta</p>
+                    <ul class="mt-2.5 space-y-1 text-xs text-[#132238]">
+                      <li>&bull; Port-Related Cargo Storage</li>
+                      <li>&bull; Container Cargo Handling</li>
+                      <li>&bull; Import, Export &amp; Temporary Storage</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-4">
+                <a href="./services/warehousing-storage.html" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors">
+                  <span>Explore Warehousing</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </a>
+                <a href="./warehousing.html" class="text-sm font-semibold text-[#155AA8] hover:text-[#0B2342] transition-colors">View Facilities &amp; Maps &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SERVICE 03 — HEAVY TRUCKING -->
+          <article class="group bg-white border border-[#DCE3EC] shadow-corporate grid grid-cols-1 lg:grid-cols-12 overflow-hidden" data-reveal>
+            <div class="lg:col-span-6 img-zoom-container bg-slate-100 min-h-[280px]">
+              <img
+                src="./assets/images/truck-heavy-lowbed.jpg"
+                alt="HANSAI prime mover tractor head pulling a multi-axle lowbed trailer transporting a yellow excavator"
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="lg:col-span-6 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Service 03</span>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-[#52637A]">Oversized &amp; Project Haulage</span>
+                </div>
+                <h3 class="mt-5 text-2xl sm:text-3xl font-extrabold text-[#0B2342] tracking-tight">Heavy Trucking</h3>
+                <p class="mt-3 text-sm sm:text-base text-[#52637A] leading-relaxed">
+                  Specialized heavy transportation solutions for oversized, heavy, and industrial cargo using heavy-duty tractors, lowbed trailers, and flatbed trailers.
+                </p>
+
+                <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-[#132238] font-medium">
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Heavy Equipment Transportation</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Lowbed Trailer Transportation</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Machinery Transportation</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Construction Equipment Haulage</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Industrial Project Cargo</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Heavy-Duty Transportation</li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-4">
+                <a href="./services/heavy-trucking.html" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors">
+                  <span>Service Details</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </a>
+                <a href="./quote.html?service=Heavy%20Trucking" class="text-sm font-semibold text-[#155AA8] hover:text-[#0B2342] transition-colors">Plan Heavy Haulage &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SERVICE 04 — GENERAL CARGO -->
+          <article class="group bg-white border border-[#DCE3EC] shadow-corporate grid grid-cols-1 lg:grid-cols-12 overflow-hidden" data-reveal>
+            <div class="lg:col-span-6 lg:order-2 img-zoom-container bg-slate-100 min-h-[280px]">
+              <img
+                src="./assets/images/cargo-flatbed-loading.jpg"
+                alt="Forklift loading strapped steel beams, metal coils, and wooden crates onto a HANSAI flatbed trailer"
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="lg:col-span-6 lg:order-1 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Service 04</span>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-[#52637A]">Multi-Sector Freight</span>
+                </div>
+                <h3 class="mt-5 text-2xl sm:text-3xl font-extrabold text-[#0B2342] tracking-tight">General Cargo</h3>
+                <p class="mt-3 text-sm sm:text-base text-[#52637A] leading-relaxed">
+                  Flexible general cargo transportation for commercial, industrial, and construction requirements across diverse cargo categories.
+                </p>
+
+                <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm text-[#132238] font-medium">
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Building Materials</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Industrial Machinery</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Steel &amp; Metal Products</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Construction Materials</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Palletized Cargo</li>
+                  <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>Commercial Goods</li>
+                  <li class="flex items-center gap-2.5 sm:col-span-2"><span class="w-1.5 h-1.5 bg-[#155AA8] shrink-0"></span>General Industrial Supplies</li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center gap-4">
+                <a href="./quote.html?service=General%20Cargo" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#155AA8] hover:bg-[#0B2342] text-white text-sm font-semibold rounded-sm transition-colors">
+                  <span>Discuss Your Shipment</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </a>
+                <a href="./services/general-cargo.html" class="text-sm font-semibold text-[#0B2342] hover:text-[#155AA8] transition-colors">View Cargo Categories &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FLEET & EQUIPMENT PREVIEW -->
+    <section id="fleet" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" data-reveal>
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Transportation Fleet</p>
+            <div class="corporate-rule mt-3 mb-5"></div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2342] tracking-tight">Fleet &amp; Equipment</h2>
+            <p class="mt-4 text-base text-[#52637A] leading-relaxed">
+              From agile urban box trucks to heavy-duty prime movers, container chassis, and multi-axle lowbed trailers, our fleet configurations align with commercial and industrial cargo demands.
+            </p>
+          </div>
+          <a href="./fleet.html" data-btn-motion class="inline-flex items-center gap-2 px-6 py-3 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors shrink-0">
+            <span>Explore Full Fleet Gallery</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7" data-reveal-group>
+          <!-- Card 1 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-light-box.jpeg" data-lightbox-title="Light Box Truck" data-lightbox-category="Light Duty" data-lightbox-caption="Enclosed commercial goods, packaged industrial supplies, and urban distribution." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-light-box.jpeg" alt="HANSAI Light Box Truck" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B2342] text-white text-[10px] font-bold uppercase tracking-wider">Light Duty</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Light Box Truck</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Protected enclosed transport for retail distribution, electronics, and packaged cargo.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-medium-box.jpeg" data-lightbox-title="Medium Box Truck" data-lightbox-category="Medium Duty" data-lightbox-caption="Intercity palletized cargo, manufacturing components, and commercial distribution." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-medium-box.jpeg" alt="HANSAI Medium Box Truck" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B2342] text-white text-[10px] font-bold uppercase tracking-wider">Medium Duty</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Medium Box Truck</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Regional FTL/LTL distribution for manufacturing output and commercial inventory.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-heavy-wingbox.jpeg" data-lightbox-title="Medium &amp; Heavy Wingbox" data-lightbox-category="Medium / Heavy Duty" data-lightbox-caption="Rapid side-loading palletized cargo for factory-to-warehouse operations." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-heavy-wingbox.jpeg" alt="HANSAI Wingbox Truck" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#155AA8] text-white text-[10px] font-bold uppercase tracking-wider">Wingbox</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Wingbox Cargo Fleet</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Hydraulic gull-wing side access built for fast forklift loading of palletized goods.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-tractor-container.jpg" data-lightbox-title="Tractor Head &amp; Container Chassis" data-lightbox-category="Heavy Duty" data-lightbox-caption="Port container haulage between Tanjung Priok and industrial corridors." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-tractor-container.jpg" alt="HANSAI Tractor Head and Container Chassis" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B2342] text-white text-[10px] font-bold uppercase tracking-wider">Heavy Duty</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Tractor Head &amp; Container Chassis</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Import-export container haulage connecting Tanjung Priok Port to industrial facilities.</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-medium-flatbed.jpg" data-lightbox-title="Medium Flatbed Truck" data-lightbox-category="Medium Duty" data-lightbox-caption="Open-deck transport for steel pipes, construction materials, and crated goods." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-medium-flatbed.jpg" alt="HANSAI Medium Flatbed Truck carrying steel pipes and crates" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B2342] text-white text-[10px] font-bold uppercase tracking-wider">Medium Duty</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Flatbed Cargo Trucks</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Strapped open-deck haulage for steel pipes, structural materials, and crated machinery.</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div data-reveal-item class="group border border-[#DCE3EC] bg-white hover:shadow-corporate transition-shadow">
+            <button type="button" data-lightbox-src="./assets/images/truck-heavy-lowbed.jpg" data-lightbox-title="Lowbed Trailer" data-lightbox-category="Heavy Duty" data-lightbox-caption="Heavy machinery, excavators, and oversized industrial project cargo." class="w-full text-left block img-zoom-container aspect-[16/10] bg-slate-100 relative">
+              <img src="./assets/images/truck-heavy-lowbed.jpg" alt="HANSAI Lowbed Trailer transporting excavator" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#155AA8] text-white text-[10px] font-bold uppercase tracking-wider">Heavy Duty</span>
+            </button>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-[#0B2342]">Lowbed Trailer</h3>
+              <p class="mt-1.5 text-sm text-[#52637A]">Low-deck multi-axle configuration for construction equipment and oversized industrial assets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. WAREHOUSE & FACILITIES + 10. NETWORK HIGHLIGHTS (NAVY SECTION) -->
+    <section class="py-20 lg:py-28 bg-[#0B2342] navy-structural-grid text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-14" data-reveal>
+          <div class="lg:col-span-7">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#2489D8]">Warehousing &amp; Network</p>
+            <div class="corporate-rule-bright mt-3 mb-5"></div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Strategic Facilities in Indonesia's Core Industrial &amp; Port Hubs</h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Our operational network connects Tangerang Headquarters with two strategic warehousing hubs positioned inside MM2100 Industrial Town and the Tanjung Priok Port Area.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8" data-reveal-group>
+          <!-- MM2100 -->
+          <div data-reveal-item class="bg-white/5 border border-white/15 overflow-hidden flex flex-col">
+            <div class="img-zoom-container aspect-[16/9] bg-[#07182E]">
+              <img src="./assets/images/warehouse-interior-racking.jpg" alt="Modern warehouse racking and forklift pallet handling inside HANSAI industrial warehouse" loading="lazy" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#2489D8]">MM2100 Warehouse</span>
+                <h3 class="mt-2 text-2xl font-bold text-white">MM2100 Industrial Town</h3>
+                <p class="text-sm text-slate-300 mt-1">Cikarang, West Java, Indonesia</p>
+                <p class="mt-4 text-sm text-slate-300 leading-relaxed">
+                  Strategically positioned within an industrial area to support manufacturing, storage, cargo consolidation, and regional distribution.
+                </p>
+              </div>
+              <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-4">
+                <a href="./warehousing.html#mm2100" class="text-sm font-semibold text-[#2489D8] hover:text-white transition-colors">Facility Overview &rarr;</a>
+                <a href="./network.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">View Location Map &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tanjung Priok -->
+          <div data-reveal-item class="bg-white/5 border border-white/15 overflow-hidden flex flex-col">
+            <div class="img-zoom-container aspect-[16/9] bg-[#07182E]">
+              <img src="./assets/images/truck-tractor-head.jpg" alt="HANSAI prime mover container operations supporting Tanjung Priok Port Area warehousing" loading="lazy" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.16em] text-[#2489D8]">Tanjung Priok Warehouse</span>
+                <h3 class="mt-2 text-2xl font-bold text-white">Tanjung Priok Port Area</h3>
+                <p class="text-sm text-slate-300 mt-1">North Jakarta, Indonesia</p>
+                <p class="mt-4 text-sm text-slate-300 leading-relaxed">
+                  A strategically positioned warehouse facility designed to support port-related cargo operations, import-export storage, and cargo distribution.
+                </p>
+              </div>
+              <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-4">
+                <a href="./warehousing.html#tanjung-priok" class="text-sm font-semibold text-[#2489D8] hover:text-white transition-colors">Facility Overview &rarr;</a>
+                <a href="./network.html" class="text-sm font-semibold text-slate-300 hover:text-white transition-colors">View Location Map &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. INDUSTRIES WE SERVE -->
+    <section id="industries" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14" data-reveal>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Sector Expertise</p>
+          <div class="corporate-rule mt-3 mb-5"></div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0B2342] tracking-tight">Industries We Serve</h2>
+          <p class="mt-4 text-base text-[#52637A] leading-relaxed">
+            Supporting core Indonesian economic sectors with dependable fleet allocation, industrial warehousing, and project cargo transport.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal-group>
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V9l6 4V9l6 4V4h4v17"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Manufacturing</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Raw material inbound logistics, factory consolidation, and finished goods distribution.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l5-9 4 6 3-4 6 7H3z"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Mining &amp; Natural Resources</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Heavy equipment mobilization, industrial components, and project cargo haulage.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 21V7l8-4 8 4v14M9 21v-6h6v6"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Construction &amp; Infrastructure</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Steel structures, building materials, dump truck haulage, and site equipment delivery.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Energy &amp; Industrial</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Power generation machinery, plant supplies, and specialized heavy-duty transport.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15l9-9 9 9M5 13v7h14v-7"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Import &amp; Export Trading</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Container haulage and temporary port-side storage near Tanjung Priok Port.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Retail &amp; Distribution</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Scheduled box and wingbox deliveries supporting regional commercial supply chains.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#DCE3EC] bg-[#F4F6F9] p-6 hover:border-[#155AA8] transition-colors">
+            <svg class="w-7 h-7 text-[#155AA8]" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+            <h3 class="mt-4 text-base font-bold text-[#0B2342]">Industrial Machinery</h3>
+            <p class="mt-2 text-sm text-[#52637A]">Lowbed and flatbed haulage for factory equipment, transformers, and oversized units.</p>
+          </div>
+
+          <div data-reveal-item class="border border-[#0B2342] bg-[#0B2342] text-white p-6 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#2489D8]">Consultation</span>
+              <h3 class="mt-3 text-base font-bold">Need Sector-Specific Transport?</h3>
+              <p class="mt-2 text-sm text-slate-300">Share your cargo specifications and route requirements with our logistics team.</p>
+            </div>
+            <a href="./quote.html" class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#2489D8] hover:text-white transition-colors">
+              <span>Request a Quote</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 & 12. CALL TO ACTION + QUOTE / CONTACT STRIP -->
+    <section class="py-20 bg-[#F4F6F9] border-t border-[#DCE3EC]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white border border-[#DCE3EC] shadow-corporate p-8 sm:p-12 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center" data-reveal>
+          <div class="lg:col-span-7">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#155AA8]">Partner With HANSAI</p>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-[#0B2342] tracking-tight">
+              Let's Move Your Business Forward.
+            </h2>
+            <p class="mt-4 text-base text-[#52637A] leading-relaxed">
+              Submit your cargo transportation, warehousing, heavy trucking, or general cargo inquiry for operational planning across Greater Jakarta and Indonesia.
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-4">
+            <a href="./quote.html" data-btn-motion class="inline-flex items-center justify-center px-7 py-3.5 bg-[#0B2342] hover:bg-[#155AA8] text-white text-sm font-semibold rounded-sm transition-colors">
+              Request a Quote
+            </a>
+            <a href="./contact.html" data-btn-motion class="inline-flex items-center justify-center px-7 py-3.5 border border-[#0B2342] text-[#0B2342] hover:bg-[#0B2342] hover:text-white text-sm font-semibold rounded-sm transition-colors">
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. CORPORATE FOOTER -->
+  <footer class="bg-[#0B2342] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4">
+          <div class="inline-block bg-white px-3.5 py-2 rounded-sm">
+            <img src="./assets/images/logo-wide.jpeg" alt="HANSAI Logistics & Trucking" class="h-8 w-auto object-contain" />
+          </div>
+          <p class="mt-5 text-sm font-semibold tracking-wide text-white">HANSAI LOGISTICS &amp; TRUCKING</p>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            "Your Trusted Logistics &amp; Transportation Partner."
+          </p>
+          <p class="mt-3 text-xs uppercase tracking-[0.16em] text-[#2489D8] font-semibold">
+            Moving Your Business Forward.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2">
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-slate-300 mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="./index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="./about.html" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="./services.html" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="./fleet.html" class="hover:text-white transition-colors">Fleet</a></li>
+            <li><a href="./warehousing.html" class="hover:text-white transition-colors">Warehousing</a></li>
+            <li><a href="./network.html" class="hover:text-white transition-colors">Network</a></li>
+            <li><a href="./contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-slate-300 mb-4">Services</h4>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li><a href="./services/cargo-transportation.html" class="hover:text-white transition-colors">Cargo Transportation</a></li>
+            <li><a href="./services/warehousing-storage.html" class="hover:text-white transition-colors">Warehousing</a></li>
+            <li><a href="./services/heavy-trucking.html" class="hover:text-white transition-colors">Heavy Trucking</a></li>
+            <li><a href="./services/general-cargo.html" class="hover:text-white transition-colors">General Cargo</a></li>
+            <li><a href="./quote.html" class="text-[#2489D8] hover:text-white font-semibold transition-colors">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Locations -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-slate-300 mb-4">Locations</h4>
+          <ul class="space-y-3 text-sm text-slate-300">
+            <li>
+              <span class="block font-semibold text-white">Tangerang</span>
+              <span class="text-xs text-slate-400">Headquarters — Greater Jakarta, Indonesia</span>
+            </li>
+            <li>
+              <span class="block font-semibold text-white">MM2100</span>
+              <span class="text-xs text-slate-400">MM2100 Industrial Town, Cikarang, West Java</span>
+            </li>
+            <li>
+              <span class="block font-semibold text-white">Tanjung Priok</span>
+              <span class="text-xs text-slate-400">Tanjung Priok Port Area, North Jakarta</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 HANSAI Logistics &amp; Trucking. All Rights Reserved.</p>
+        <p>Integrated Logistics, Warehousing &amp; Heavy Trucking — Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+  <script type="module" src="./assets/js/animations.js"></script>
+  <script src="./assets/js/lightbox.js"></script>
+</body>
+</html>
